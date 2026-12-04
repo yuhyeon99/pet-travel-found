@@ -14,8 +14,8 @@
 ## 배포 주소
 
 > **서비스 URL** : <del>http://dev-web-ide-fe-prod-apne2.s3-website-ap-southeast-2.amazonaws.com/</del>	https://pet-travel.yuhyeon.dev <br />
-> **프론트엔드 배포** : <del>AWS S3 정적 웹 호스팅 기반 배포 파이프라인 구성</del> <br /> (업데이트 예정)
-> **배포 자동화** : <del>GitHub Actions를 통한 빌드 및 S3 업로드 자동화</del> <br /> (업데이트 예정)
+> **프론트엔드 배포** : <del>AWS S3 정적 웹 호스팅 기반 배포 파이프라인 구성</del> (업데이트 예정) <br />
+> **배포 자동화** : <del>GitHub Actions를 통한 빌드 및 S3 업로드 자동화</del> (업데이트 예정) <br />
 > **배포 문서** : <del>[S3_IAM_Project_Deploy_Setup.md](./aws/S3_IAM_Project_Deploy_Setup.md) </del> (업데이트 예정)
 
 ## 프로젝트 소개
